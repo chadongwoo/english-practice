@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Pretendard", "Malgun Gothic", system-ui, sans-serif;
+  background: #f5f6fb;
+  color: #1f2333;
+  word-break: keep-all;
+}
+
+.header {
+  padding: 18px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #e8e9f2;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #5b5ce2;
+}
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 56px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  color: #6b7088;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 32px 20px;
+  font: inherit;
+  color: inherit;
+  background: #ffffff;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(40, 42, 90, 0.07);
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(40, 42, 90, 0.13);
+}
+
+.card.selected {
+  border-color: #5b5ce2;
+  background: #f0f0ff;
+}
+
+.icon {
+  font-size: 2.6rem;
+  margin-bottom: 8px;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.card-english {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #5b5ce2;
+}
+
+.card-desc {
+  font-size: 0.9rem;
+  color: #6b7088;
+}
+
+.message {
+  min-height: 1.5em;
+  margin-top: 32px;
+  font-weight: 600;
+  color: #5b5ce2;
+}

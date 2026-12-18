@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>영어 회화 연습</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <span class="logo">💬 TalkTalk</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>오늘은 어떤 상황을<br>연습해 볼까요?</h1>
+      <p>상황을 하나 골라 영어로 대화해 보세요.</p>
+    </section>
+
+    <section class="cards">
+      <button class="card" type="button" data-name="카페" aria-pressed="false">
+        <span class="icon">☕</span>
+        <span class="card-title">카페</span>
+        <span class="card-english">At a Café</span>
+        <span class="card-desc">음료 주문하기</span>
+      </button>
+
+      <button class="card" type="button" data-name="공항" aria-pressed="false">
+        <span class="icon">✈️</span>
+        <span class="card-title">공항</span>
+        <span class="card-english">At the Airport</span>
+        <span class="card-desc">체크인하고 짐 부치기</span>
+      </button>
+
+      <button class="card" type="button" data-name="자기소개" aria-pressed="false">
+        <span class="icon">👋</span>
+        <span class="card-title">자기소개</span>
+        <span class="card-english">Introducing Yourself</span>
+        <span class="card-desc">처음 만난 사람과 인사하기</span>
+      </button>
+    </section>
+
+    <p id="message" class="message" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
