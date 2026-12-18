@@ -11,36 +11,63 @@
     <span class="logo">💬 TalkTalk</span>
   </header>
 
-  <main class="container">
+  <main class="container" id="home">
     <section class="hero">
       <h1>오늘은 어떤 상황을<br>연습해 볼까요?</h1>
       <p>상황을 하나 골라 영어로 대화해 보세요.</p>
     </section>
 
     <section class="cards">
-      <button class="card" type="button" data-name="카페" aria-pressed="false">
+      <button class="card" type="button" data-key="cafe">
         <span class="icon">☕</span>
         <span class="card-title">카페</span>
         <span class="card-english">At a Café</span>
         <span class="card-desc">음료 주문하기</span>
       </button>
 
-      <button class="card" type="button" data-name="공항" aria-pressed="false">
+      <button class="card" type="button" data-key="airport">
         <span class="icon">✈️</span>
         <span class="card-title">공항</span>
         <span class="card-english">At the Airport</span>
         <span class="card-desc">체크인하고 짐 부치기</span>
       </button>
 
-      <button class="card" type="button" data-name="자기소개" aria-pressed="false">
+      <button class="card" type="button" data-key="intro">
         <span class="icon">👋</span>
         <span class="card-title">자기소개</span>
         <span class="card-english">Introducing Yourself</span>
         <span class="card-desc">처음 만난 사람과 인사하기</span>
       </button>
-    </section>
 
-    <p id="message" class="message" aria-live="polite"></p>
+      <button class="card" type="button" data-key="hotel">
+        <span class="icon">🏨</span>
+        <span class="card-title">호텔</span>
+        <span class="card-english">At a Hotel</span>
+        <span class="card-desc">체크인하고 요청하기</span>
+      </button>
+
+      <button class="card" type="button" data-key="market">
+        <span class="icon">🛒</span>
+        <span class="card-title">슈퍼마켓</span>
+        <span class="card-english">At a Supermarket</span>
+        <span class="card-desc">물건 찾고 계산하기</span>
+      </button>
+    </section>
+  </main>
+
+  <main class="chat" id="chat" hidden>
+    <div class="chat-top">
+      <button class="back" id="back" type="button">← 뒤로</button>
+      <h2 id="chat-title"></h2>
+    </div>
+
+    <div class="messages" id="messages" aria-live="polite"></div>
+
+    <form class="answer" id="form">
+      <input id="input" type="text" lang="en" placeholder="영어로 답해 보세요" autocomplete="off" enterkeyhint="send" aria-label="영어 답변">
+      <button id="send" type="submit">보내기</button>
+    </form>
+    <button class="restart" id="restart" type="button" hidden>처음부터 다시 하기</button>
   </main>
 
   <script src="script.js"></script>
